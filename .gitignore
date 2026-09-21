@@ -115,3 +115,4 @@ dist
 # We are deliberately NOT ignoring .env files here 
 # because this is a template repository and the user 
 # wants the default .env to be pushed and cloned.
+config.bat
